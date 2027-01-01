@@ -6,6 +6,10 @@ Aplicación web que arma la planilla mensual de turnos de un equipo y la descarg
 - Grupos, contraturnos y turnos extra
 - Vista previa con colores antes de exportar
 
+![Vista previa de la planilla de turnos](docs/captura.png)
+
+Captura con datos inventados. **[Ver demo en línea](https://danielp0107.github.io/hoja-servicios/)**
+
 ## Uso
 Abre `index.html` en el navegador (requiere internet para cargar ExcelJS).
 
